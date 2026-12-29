@@ -68,6 +68,8 @@ python test.py \
 
 Quantitative results (PSNR/SSIM) are written to `evaluation.xls` / `evaluation_allviews.xls`, and the reconstructed views are saved under the result directory when `--save_output True`.
 
+> **Note:** For the final quantitative evaluation, save the reconstructed views as PNG images and compute the metrics on the saved images, excluding the central view.
+
 ## 📥 Download
 
 The dataset and the results from various methods are available at the following link:
